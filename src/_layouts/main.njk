@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,6 +9,8 @@
   <title>Just a title</title>
 </head>
 <body>
-  <p>Just some unstyled content</p>
+  <h1>{{title}} - from 'main.njk' layout</h1>
+  <p>{{ collections.posts.length }} posts in 'posts' collection from 'main.njk' Layout</p>
+   {{ content | safe }}
 </body>
 </html>
